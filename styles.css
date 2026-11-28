@@ -103,3 +103,11 @@ a:focus-visible{outline-color:#470012}
 @media(max-width:700px){.hero-art{background:none}.hero-portrait{width:100%;height:62%}}
 
 .journey{background:#faf9f7;padding-bottom:120px}.journey-heading{padding:120px 0 75px}.journey-heading h2{font-size:clamp(54px,6vw,90px);font-weight:400;letter-spacing:-.06em;line-height:1;margin:0}.journey-heading em{color:#470012}.journey-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7%;border-top:1px solid #ddd8d6;padding-top:35px}.journey h3{font-size:17px;letter-spacing:-.03em;margin:0 0 25px}.journey p{font-size:14px;line-height:1.8;color:#625b5d}.journey p strong{color:#262224}.journey article h3:not(:first-child){margin-top:38px}.skills-list{border-top:1px solid #ddd8d6;margin-top:60px;padding-top:30px}.skills-list p{max-width:760px}@media(max-width:700px){.journey{padding-bottom:85px}.journey-heading{padding:90px 0 55px}.journey-grid{grid-template-columns:1fr;gap:35px}}
+
+/* Readable details and skills */
+.intro-copy p,.interests-head>p,.interest-row p,.closing-bottom p,.journey p,.study-note p{font-size:17px;line-height:1.8;color:#514a4c}
+.interest-row{grid-template-columns:1fr minmax(220px,40%)}
+.skills-grid{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0}
+.skills-grid li{display:flex;align-items:center;gap:14px;padding:18px;background:#f0efed;color:#342b2e;font-size:15px}
+.skills-grid svg{flex:none;width:24px;height:24px;color:#470012}
+@media(max-width:700px){.interest-row{grid-template-columns:1fr}.interest-row p{grid-column:1;grid-row:auto}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skills-grid li{padding:14px;font-size:14px}}
