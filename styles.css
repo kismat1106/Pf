@@ -100,3 +100,9 @@ footer{border-color:#484044;color:#f3f1f1}
 footer p{color:#b1a8ab}
 a:focus-visible{outline-color:#e7a4b5}
 @media(max-width:700px){.hero-art{background:radial-gradient(ellipse 70% 45% at 77% 70%,rgba(112,16,41,.96) 0%,rgba(83,10,29,.8) 45%,transparent 100%)}.hero-portrait{width:100%}}
+
+/* Burgundy backlight and right-aligned portrait */
+.hero-art{background:radial-gradient(ellipse 36% 60% at 76% 49%,#470012 0%,rgba(71,0,18,.94) 38%,rgba(71,0,18,.42) 69%,transparent 100%)}
+.hero-portrait{right:0;width:60%;mask-image:linear-gradient(to right,transparent,#000 12%);-webkit-mask-image:linear-gradient(to right,transparent,#000 12%)}
+.hero-portrait img{right:0;filter:none}
+@media(max-width:700px){.hero-art{background:radial-gradient(ellipse 72% 46% at 79% 71%,#470012 0%,rgba(71,0,18,.85) 45%,transparent 100%)}.hero-portrait{width:100%}}
