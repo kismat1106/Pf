@@ -111,6 +111,11 @@ document.addEventListener('keydown', (event) => {
 });
 commandInput.addEventListener('input', filterCommands);
 commandInput.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    commandDialog.close();
+    return;
+  }
   if (event.key === 'Enter') {
     const first = commandLinks.find((link) => !link.hidden);
     if (first) first.click();
